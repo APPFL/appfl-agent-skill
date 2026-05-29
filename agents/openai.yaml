@@ -1,0 +1,4 @@
+interface:
+  display_name: "APPFL"
+  short_description: "Build and customize APPFL applications"
+  default_prompt: "Use $appfl to help me configure and customize an APPFL federated learning application."
